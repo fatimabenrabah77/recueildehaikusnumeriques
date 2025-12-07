@@ -1,0 +1,121 @@
+body {
+	margin: 0;
+	height: 100vh;
+	overflow: hidden;
+	background: url("image/mail.png") center/cover no-repeat fixed;
+	font-family: 'GowaRegular', Garamond, serif;
+}
+h1 {
+
+	text-align:center;
+	margin-top:30px;
+	font-family: Garamond;
+	font-size:38px;
+	color:white;
+	font-family: 'GowaRegular';
+    font-weight: normal;
+    font-style: normal;
+}
+h2 {
+	text-align:center;
+	margin-bottom:20px;
+	font-family: Garamond;
+	font-size:35px;
+	color:#003300;
+	font-family: 'GowaRegular';
+    font-weight: normal;
+    font-style: normal;
+	border-style:double;
+	border-color:black;
+	margin-left: 50px;
+	margin-right: 50px;
+	padding:10px;
+	border-radius: 20px;
+	background-color:#e8ace8;
+}
+p{
+	margin-left:50px;
+	margin-right: 50px;
+	text-align: justify;
+	font-family: Garamond;
+	font-size:20px;
+	color:white;
+	font-family: 'GowaRegular';
+    font-weight: normal;
+    font-style: normal;
+	margin-bottom:5px;
+}
+.tourne:hover {
+	transform:rotate(180deg);
+}	
+.hover:link{
+	color:#666699;
+}
+.hover:visited{
+	color:#004d99;
+}
+.hover:hover{
+	color:#e0e0eb;
+}
+a{
+	text-decoration:none;
+	color:#e600e6;
+}
+a:link{
+	color:#e600e6;
+}
+a:visited{
+	color:#b300b3;
+}
+a:hover{
+	color:#669900;
+}
+.haiku {
+	position: fixed;
+	z-index: 10;
+	max-width: 700px;
+	margin-left: 315px;
+	margin-right:550px;
+	margin-bottom: 10px;
+	margin-top:300px;
+	padding: 40px;
+	background: rgba(255, 255, 255, 0.85);
+	border-radius: 15px;
+	text-align: center;
+	box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+	background: transparent;
+}
+.image{
+	position: fixed;
+	bottom: 10px;        
+	right: 10px;     
+}	
+.translate {
+  position: relative;
+  display: block;
+  cursor: pointer;
+  padding-top: 45px;        
+  min-height: 50px;
+}
+
+.translate::after{
+  content: attr(data-fr); 
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+}
+
+.translate:hover::after {
+  opacity: 1; 
+}
+
+.translate span {
+  transition: opacity 0.3s;
+}
+
+.translate:hover span {
+  opacity: 0; 
+}

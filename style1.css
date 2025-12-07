@@ -1,0 +1,61 @@
+h1 {
+
+	text-align:center;
+	margin-top:155px;
+	font-family: Garamond;
+	font-size:38px;
+	color:#003300;
+	font-family: 'GowaRegular';
+    font-weight: normal;
+    font-style: normal;
+}
+h2 {
+	text-align:center;
+	margin-bottom:20px;
+	font-family: Garamond;
+	font-size:35px;
+	color:#003300;
+	font-family: 'GowaRegular';
+    font-weight: normal;
+    font-style: normal;
+	border-style:double;
+	border-color:black;
+	margin-left: 300px;
+	margin-right: 200px;
+	padding:10px;
+	border-radius: 20px;
+}
+p{
+	margin-left:300px;
+	margin-right: 200px;
+	text-align: justify;
+	font-family: Garamond;
+	font-size:20px;
+	color:#ff80ff;
+	font-family: 'GowaRegular';
+    font-weight: normal;
+    font-style: normal;
+	margin-bottom:5px;
+}
+a{
+	text-decoration:none;
+	color:#e600e6;
+}
+a:link{
+	color:#e600e6;
+}
+a:visited{
+	color:#b300b3;
+}
+a:hover{
+	color:#669900;
+}	
+body {
+  background: url("image/paint.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+.eloigner{
+	margin-top: 115px;
+	margin-left:200px;
+}
+          

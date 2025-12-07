@@ -1,0 +1,49 @@
+<head>
+	<meta charset="UTF-8">
+	<meta name="author" content="Fatima Benrabah">
+	<title>instagram</title>
+	<link rel="stylesheet" href="stylei.css">
+	<link rel="stylesheet" media="screen" href="https://fontlibrary.org//face/gowa" type="text/css"/> 
+</head>
+<body>
+<button class="comment-btn" aria-label="Commentaires">
+	<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2">
+		<path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.7 0-3.3-.5-4.6-1.4l-5.9 1.9 1.9-5.9A8.5 8.5 0 0 1 4 12.5 8.5 8.5 0 0 1 21 11.5z"/>
+	</svg>
+</button>
+<div class="popup" id="popup">
+<div class="popup-inner">
+<button class="close-btn">✖</button>
+<h1>Recueil de haïkus</h1>
+	<h2>instagram</h2>
+	<p> 
+Tolkien livres, films <br>
+Dans le monde qu’il a créé <br>
+Seigneur des <a class=hoveri href="https://i.pinimg.com/originals/86/cf/b4/86cfb413670e65125d52aa548090868b.gif">Anneaux</a> <br>
+
+Film ou trilogie <br>
+Immergée dans l’univers <br>
+La langue elfique <br>
+
+Jeune, tatouée <br>
+Absorbée par l’histoire <br>
+Mon film préféré <br>
+</p>
+</div>
+</div>
+<script>
+	document.querySelector('.comment-btn').onclick = () => {
+		document.getElementById('popup').classList.add('open');
+	};
+	document.querySelector('.close-btn').onclick = () => {
+		document.getElementById('popup').classList.remove('open');
+	};
+	document.getElementById('popup').onclick = (e) => {
+		if (e.target === e.currentTarget) document.getElementById('popup').classList.remove('open');
+	};
+</script>
+			<img src="image/mem.jpg" class=arrondi alt="MEM sur le seigneur des Anneaux : -I've figured out a way to destroy the ring. -What is it? _procides to show the ring_ -It's that little round gold thind over there. But that's not important right now. ">
+		<p class=lien>Retour à la <a href="index.html"> page d'acceuil <a/>, <a href="sommaire.html"> sommaire </a>, <a href="reddit.html"> reddit </a>, <a href="mail.html"> email </a>, <a href="tweet.html"> tweet </a>, <a href="wikipedia.html"> wikipédia </a>, <a href="journal.html"> journal d'écriture </a>
+		</p>
+	
+</body>

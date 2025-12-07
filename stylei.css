@@ -1,0 +1,146 @@
+body {
+ margin: 0;
+	padding: 0;
+	min-height: 100vh;
+	background: url('image/instagram.jpg') center/cover no-repeat fixed !important;
+	font-family: 'GowaRegular', Garamond, serif;
+	position: relative;
+	overflow-x: hidden;
+	z-index: 1;
+}
+h1 {
+
+	text-align:center;
+	margin-top:30px;
+	font-family: Garamond;
+	font-size:38px;
+	color:#003300;
+	font-family: 'GowaRegular';
+    font-weight: normal;
+    font-style: normal;
+}
+h2 {
+	text-align:center;
+	margin-bottom:20px;
+	font-family: Garamond;
+	font-size:35px;
+	color:#003300;
+	font-family: 'GowaRegular';
+    font-weight: normal;
+    font-style: normal;
+	border-style:double;
+	border-color:black;
+	margin-left: 50px;
+	margin-right: 50px;
+	padding:10px;
+	border-radius: 20px;
+	background-color:#e8ace8;
+}
+p{
+	margin-left:50px;
+	margin-right: 50px;
+	text-align: justify;
+	font-family: Garamond;
+	font-size:20px;
+	color:black;
+	font-family: 'GowaRegular';
+    font-weight: normal;
+    font-style: normal;
+	margin-bottom:5px;
+}
+a{
+	text-decoration:none;
+	color:#e600e6;
+}
+a:link{
+	color:#e600e6;
+}
+a:visited{
+	color:#b300b3;
+}
+a:hover{
+	color:#669900;
+}
+.hoveri:link{
+	color:black;
+}
+.hoveri:visited{
+	color:black;
+}
+.hoveri:hover{
+   font-family: 'MayaRegular';
+   font-weight: normal;
+   font-style: normal;
+	color:#ffcc00;
+}
+.lien{
+	margin-left:450px;
+	color:#ff80ff;
+}
+.arrondi{
+	width: 300px;       
+  border-radius: 20px;  
+  margin-left: 450px;
+  margin-top: 265px; 
+  margin-bottom: 65px;
+}
+.comment-btn {
+	position: fixed;
+	top: 610px;        
+	left: 470px;      
+	width: 60px;
+	height: 60px;
+	background: white;
+	border-radius: 50%;
+	box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+	border: none;
+	cursor: pointer;
+	z-index: 20;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	transition: 0.3s;
+}
+
+.comment-btn:hover {
+	transform: scale(1.1);
+	background: #f0f0f0;
+}
+.popup {
+	position: fixed;
+	inset: 0;
+	background: rgba(0,0,0,0.75);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	visibility: hidden;
+	opacity: 0;
+	transition: all 0.4s;
+	z-index: 200;
+}
+
+.popup.open {
+	visibility: visible;
+	opacity: 1;
+}
+
+.popup-inner {
+	background: white;
+	padding: 35px;
+	max-width: 700px;
+	border-radius: 20px;
+	text-align: center;
+	position: relative;
+	box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+.close-btn {
+	position: absolute;
+	top: 12px;
+	right: 16px;
+	background: none;
+	border: none;
+	font-size: 28px;
+	cursor: pointer;
+	color: #333;
+}
